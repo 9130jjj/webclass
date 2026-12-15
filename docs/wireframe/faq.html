@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자주묻는질문 | 펜테크 와이어프레임 v4</title>
+<link rel="stylesheet" href="wf.css">
+<style>
+  .faq-list { margin-top: 28px; }
+  .faq-list details.more > summary { font-size: 18px; }
+  .faq-list .q-tag { display: inline-block; font-size: 14px; color: var(--sub); margin-right: 8px; white-space: nowrap; }
+</style>
+</head>
+<body class="sub" data-page="faq">
+<main>
+  <section class="sub-hero">
+    <div class="wrap">
+      <p class="crumb" data-crumb></p>
+      <h1>자주묻는질문</h1>
+      <p class="lead">현장에 맞는 정확한 상담으로 최적의 시공 해법을 제안합니다</p>
+      <span class="memo block">원본 질문 34개를 모두 옮김 (여기엔 9개만 예시) · 원본은 [루프가드] [경사지붕] 같은 꼬리표가 제목 앞에 붙어 있음 → 공법은 거르기 버튼으로, 세부 꼬리표만 작게 · 공법 페이지에서 '질문 모두 보기'를 누르면 그 공법으로 걸러진 채 열림</span>
+    </div>
+  </section>
+
+  <section class="tight" aria-label="질문 목록">
+    <div class="wrap">
+      <div class="chips" data-filter="#faqList" aria-label="공법으로 거르기">
+        <button type="button" data-f="all" aria-pressed="true">전체 34</button>
+        <button type="button" data-f="루프가드" aria-pressed="false">루프가드 13</button>
+        <button type="button" data-f="월터가드" aria-pressed="false">월터가드 6</button>
+        <button type="button" data-f="펜터가드" aria-pressed="false">펜터가드 6</button>
+        <button type="button" data-f="로드가드" aria-pressed="false">로드가드 6</button>
+        <button type="button" data-f="방수용어" aria-pressed="false">방수 용어 3</button>
+      </div>
+      <div class="faq-list" id="faqList">
+        <details class="more" data-tags="루프가드"><summary><span><span class="q-tag">루프가드 · 경사지붕</span>경사면에도 방수공사를 할 수 있나요?</span></summary><div class="in"><p>[답변 — 원본 FAQ에서 옮김]</p></div></details>
+        <details class="more" data-tags="루프가드"><summary><span><span class="q-tag">루프가드 · 건축폐기물</span>구도막 제거 시 폐기물이 너무 많이 나오지 않나요?</span></summary><div class="in"><p>[답변 — 원본 FAQ에서 옮김]</p></div></details>
+        <details class="more" data-tags="루프가드"><summary><span><span class="q-tag">루프가드 · 개인주택</span>루프가드 공법을 개인주택에서 직접 시공할 수 있나요?</span></summary><div class="in"><p>[답변 — 원본 FAQ에서 옮김]</p></div></details>
+        <details class="more" data-tags="루프가드"><summary><span><span class="q-tag">루프가드 · 금속기와</span>금속기와가 찌그러졌을 때, 실리콘이나 교체가 답인가요?</span></summary><div class="in"><p>[답변 — 원본 FAQ에서 옮김]</p></div></details>
+        <details class="more" data-tags="루프가드"><summary><span><span class="q-tag">루프가드 · 칼라강판</span>칼라강판에 녹이 슬어 변형이 생겼을 때 어떻게 방수하나요?</span></summary><div class="in"><p>[답변 — 원본 FAQ에서 옮김]</p></div></details>
+        <details class="more" data-tags="월터가드"><summary><span><span class="q-tag">월터가드 · ALC블록</span>노후한 ALC의 가장 큰 문제는 무엇인가요?</span></summary><div class="in"><p>[답변 — 원본 FAQ에서 옮김]</p></div></details>
+        <details class="more" data-tags="펜터가드"><summary><span><span class="q-tag">펜터가드 · 지하주차장</span>펜터가드 특징은 무엇인가요?</span></summary><div class="in"><p>[답변 — 원본 FAQ에서 옮김]</p></div></details>
+        <details class="more" data-tags="펜터가드"><summary><span><span class="q-tag">펜터가드 · 지하주차장</span>겨울에도 시공이 가능한가요?</span></summary><div class="in"><p>[답변 — 원본 FAQ에서 옮김]</p></div></details>
+        <details class="more" data-tags="로드가드"><summary><span><span class="q-tag">로드가드 · 미끄럼방지포장재</span>미끄럼방지포장재는 주로 어디에 적용되나요?</span></summary><div class="in"><p>[답변 — 원본 FAQ에서 옮김]</p></div></details>
+        <details class="more" data-tags="방수용어"><summary><span><span class="q-tag">방수 용어 · 펜테크 공법</span>펜테크 방수 공법과 제품 용어를 알려주세요.</span></summary><div class="in"><p>[답변 — 원본 FAQ에서 옮김]</p></div></details>
+      </div>
+      <span class="memo block">원본 질문 '금속기와가 찌그러, …'는 문장이 끊겨 있어 다듬음 · 답변은 &lt;details&gt;로 접어 두어 스크립트 없이도 열림</span>
+    </div>
+  </section>
+
+  <section class="cta-end" aria-labelledby="end-title" data-bar-hide="end">
+    <div class="wrap">
+      <h2 id="end-title">찾는 답이 없으신가요?</h2>
+      <div class="btns">
+        <a class="btn" href="quote.html">견적 문의하기</a>
+        <a class="btn line" href="tel:15997041">전화 상담 1599-7041</a>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="wf.js"></script>
+</body>
+</html>

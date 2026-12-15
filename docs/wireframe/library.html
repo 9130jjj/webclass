@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자료실 | 펜테크 와이어프레임 v4</title>
+<link rel="stylesheet" href="wf.css">
+<style>
+  .doc { display: grid; grid-template-columns: 160px 1fr; gap: 28px; align-items: center; }
+  .doc .ph { aspect-ratio: 3 / 4; border-radius: 6px; }
+  .doc h3 { font-size: 24px; margin: 4px 0 6px; }
+  @media (max-width: 900px) { .doc { grid-template-columns: 110px 1fr; gap: 18px; } .doc h3 { font-size: 20px; } }
+</style>
+</head>
+<body class="sub" data-page="library">
+<main>
+  <section class="sub-hero">
+    <div class="wrap">
+      <p class="crumb" data-crumb></p>
+      <h1>자료실</h1>
+      <p class="lead">펜테크의 기술과 공법을 자료로 확인하세요.</p>
+      <span class="memo block">원본 '다운로드'(시방서 1개) + 메뉴에 없던 'E-카달로그' 페이지(contact/catalog.html)를 합침 · 자료가 2개뿐이라 목록 표 대신 카드 2장 · 다른 공법 시방서가 생기면 시방서 묶음에 추가</span>
+    </div>
+  </section>
+
+  <section class="tight" aria-labelledby="cat-title">
+    <div class="wrap">
+      <p class="eyebrow">E-카탈로그</p>
+      <h2 id="cat-title" style="font-size:28px">펜테크 기술을 한눈에</h2>
+      <div class="card doc" style="margin-top:20px">
+        <div class="ph" role="img" aria-label="카탈로그 표지"><span>표지</span></div>
+        <div>
+          <span class="num">제품 · 공법 · 시공 사례</span>
+          <h3>펜테크 카탈로그 (국문)</h3>
+          <p>2025년 9월 판</p>
+          <div class="btns" style="margin-top:16px"><a class="btn" href="#">미리보기</a><a class="btn line" href="#">다운로드 (PDF)</a></div>
+          <span class="memo block">원본 파일명 '[펜테크] 카다로그_국문_250924' → 판 날짜는 파일명에서 읽은 것 · 용량 표시 추가 제안</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tight sec-alt" aria-labelledby="spec-title">
+    <div class="wrap">
+      <p class="eyebrow">시방서</p>
+      <h2 id="spec-title" style="font-size:28px">현장에 맞는 보수·방수 시방서</h2>
+      <div class="card doc" style="margin-top:20px">
+        <div class="ph" role="img" aria-label="시방서 표지"><span>표지</span></div>
+        <div>
+          <span class="num">루프가드 (지붕방수)</span>
+          <h3>ROOF GUARD 시방서</h3>
+          <p>노출식 차열방수 복합공법</p>
+          <div class="btns" style="margin-top:16px"><a class="btn" href="#">미리보기</a><a class="btn line" href="#">다운로드</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-end" aria-labelledby="end-title" data-bar-hide="end">
+    <div class="wrap">
+      <h2 id="end-title" class="placeholder-copy">[상담으로 이어지는 한 문장]</h2>
+      <div class="btns">
+        <a class="btn" href="quote.html">견적 문의하기</a>
+        <a class="btn line" href="tel:15997041">전화 상담 1599-7041</a>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="wf.js"></script>
+</body>
+</html>

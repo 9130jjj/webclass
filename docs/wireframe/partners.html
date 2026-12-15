@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>협력기업 | 펜테크 와이어프레임 v4</title>
+<link rel="stylesheet" href="wf.css">
+</head>
+<body class="sub" data-page="partners">
+<main>
+  <section class="sub-hero">
+    <div class="wrap">
+      <p class="crumb" data-crumb></p>
+      <h1>협력기업</h1>
+      <p class="lead">지속가능한 상생을 위한 협력 파트너를 기다립니다</p>
+      <span class="memo block">원본 2쪽(협약사 리스트 · 협약 문의) → 1쪽 · 위쪽 = 모집·문의 (2순위 목적 '협약사 모집'), 아래쪽 = 협약사 목록 · 하위 메뉴 두 개는 이 페이지 안의 위치로 이동</span>
+    </div>
+  </section>
+
+  <section id="join" class="tight" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="split" style="align-items:start">
+        <div>
+          <p class="eyebrow">협약 모집</p>
+          <h2 id="join-title" class="placeholder-copy">[문구 — 펜테크 공법으로 함께 시공할 파트너]</h2>
+          <ul class="plain">
+            <li><b>모집 대상</b> — [원본에 없음 · 펜테크 확인 필요]</li>
+            <li><b>협약 혜택</b> — [원본에 없음 · 펜테크 확인 필요]</li>
+            <li><b>진행 순서</b> — [원본에 없음 · 펜테크 확인 필요]</li>
+          </ul>
+          <span class="memo block">원본 협약 문의 페이지에는 제목과 폼만 있음 → 모집 내용을 지어내지 않고 자리만 둠 · ESG의 '협력사 상생·공정 계약'은 근거로 쓸 수 있음</span>
+        </div>
+        <div>
+          <h3 style="font-size:24px;margin:0 0 16px">협약 문의</h3>
+          <form class="form" data-wf-form novalidate aria-label="협약 문의 폼">
+            <div class="row2">
+              <div class="field"><label for="p-org">업체명<span class="req" aria-hidden="true">*</span></label><input id="p-org" name="org" type="text" required autocomplete="organization"></div>
+              <div class="field"><label for="p-name">담당자명<span class="req" aria-hidden="true">*</span></label><input id="p-name" name="name" type="text" required autocomplete="name"></div>
+            </div>
+            <div class="row2">
+              <div class="field"><label for="p-tel">연락처<span class="req" aria-hidden="true">*</span></label><input id="p-tel" name="tel" type="tel" required inputmode="tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+              <div class="field"><label for="p-mail">이메일<span class="req" aria-hidden="true">*</span></label><input id="p-mail" name="mail" type="email" required autocomplete="email"></div>
+            </div>
+            <div class="field"><label for="p-msg">문의내용<span class="req" aria-hidden="true">*</span></label><textarea id="p-msg" name="msg" required></textarea></div>
+            <div class="field"><label for="p-file">회사 소개 자료<span class="opt-label">선택</span></label><input id="p-file" name="file" type="file"></div>
+            <label class="agree"><input id="p-agree" type="checkbox" name="agree" required><span>개인정보 수집·이용에 동의합니다 (필수) · <a href="quote.html#privacy">내용 보기</a></span></label>
+            <button class="btn" type="submit">협약 문의 보내기</button>
+            <span class="memo block">협약 폼은 아직 이야기 전 → 원본 항목 그대로 두고 파일만 선택으로 바꿈 · 실제 전송 없음</span>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="list" class="tight sec-alt" aria-labelledby="list-title">
+    <div class="wrap">
+      <p class="eyebrow">협약사 목록</p>
+      <h2 id="list-title">함께 성장해온 협력 파트너</h2>
+      <div class="search-row">
+        <label for="pRegion">지역</label>
+        <select id="pRegion">
+          <option value="all">전체 지역</option>
+          <option value="서울">서울</option>
+          <option value="경기">경기</option>
+          <option value="인천">인천</option>
+          <option value="기타">[원본 지역 목록]</option>
+        </select>
+        <label for="pSearch">협약사 이름으로 찾기</label>
+        <input id="pSearch" type="search" placeholder="협약사 이름으로 찾기">
+      </div>
+      <p style="margin:16px 0 0;font-weight:700" aria-live="polite">검색 결과 <span id="pCount"></span></p>
+      <div class="t-wrap">
+        <table class="t" id="pTable">
+          <thead><tr><th scope="col">지역</th><th scope="col">협약사명</th><th scope="col">전화번호</th><th scope="col">주소</th></tr></thead>
+          <tbody>
+            <tr data-region="서울"><td>서울</td><td>[협약사명 A]</td><td>[전화번호]</td><td>[주소]</td></tr>
+            <tr data-region="서울"><td>서울</td><td>[협약사명 B]</td><td>[전화번호]</td><td>[주소]</td></tr>
+            <tr data-region="경기"><td>경기</td><td>[협약사명 C]</td><td>[전화번호]</td><td>[주소]</td></tr>
+            <tr data-region="경기"><td>경기</td><td>[협약사명 D]</td><td>[전화번호]</td><td>[주소]</td></tr>
+            <tr data-region="인천"><td>인천</td><td>[협약사명 E]</td><td>[전화번호]</td><td>[주소]</td></tr>
+            <tr data-region="기타"><td>[지역]</td><td>[협약사명 F]</td><td>[전화번호]</td><td>[주소]</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <span class="memo block">협약사 정보는 원본 '협약사 리스트'에서 그대로 옮김 · 원본의 NO(번호) 칸은 뺌 · 원본에 있던 엑셀 다운로드는 고객에게 필요 없어 보여 뺌 (제안) · 모바일에서는 표가 옆으로 밀림 → 카드형으로 바꿀지 나중에</span>
+    </div>
+  </section>
+</main>
+<script src="wf.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>언론보도 | 펜테크 와이어프레임 v4</title>
+<link rel="stylesheet" href="wf.css">
+<style>
+  .press { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 28px; }
+  .press a { display: grid; grid-template-columns: 180px 1fr; gap: 20px; align-items: center; padding: 16px; }
+  .press .ph { aspect-ratio: 4 / 3; border-radius: 6px; margin: 0; }
+  .press .src { font-size: 14px; font-weight: 700; color: var(--sub); }
+  .press h3 { font-size: 18px; margin: 4px 0 6px; }
+  @media (max-width: 900px) { .press { grid-template-columns: 1fr; } .press a { grid-template-columns: 110px 1fr; gap: 14px; } }
+</style>
+</head>
+<body class="sub" data-page="press">
+<main>
+  <section class="sub-hero">
+    <div class="wrap">
+      <p class="crumb" data-crumb></p>
+      <h1>언론보도</h1>
+      <p class="lead">공식 보도를 통해 만나는 펜테크의 소식</p>
+      <span class="memo block">원본 기사 8건 · 누르면 기사 원문 새 탭 · 8건이라 거르기 버튼은 두지 않음 · 날짜는 원본 목록에서 옮길 것</span>
+    </div>
+  </section>
+
+  <section class="tight" aria-label="기사 목록">
+    <div class="wrap">
+      <div class="press">
+        <a class="card" href="#"><div class="ph" role="img" aria-label="기사 사진"><span>사진</span></div><div><span class="src">아파트관리신문 · 2026.12.02</span><h3>AI·드론 외벽 진단 기술 무료로 체험한다</h3><span class="ext">원문 보기 ↗</span></div></a>
+        <a class="card" href="#"><div class="ph" role="img" aria-label="기사 사진"><span>사진</span></div><div><span class="src">머니투데이 · [날짜]</span><h3>펜테크·넥스비전랩, 건물 외벽 유지관리 플랫폼 '에어레카' 특허 3건 확보</h3><span class="ext">원문 보기 ↗</span></div></a>
+        <a class="card" href="#"><div class="ph" role="img" aria-label="기사 사진"><span>사진</span></div><div><span class="src">한국아파트신문 · [날짜]</span><h3>펜테크, AI 외벽 유지관리 플랫폼 에어레카 3.0 출범</h3><span class="ext">원문 보기 ↗</span></div></a>
+        <a class="card" href="#"><div class="ph" role="img" aria-label="기사 사진"><span>사진</span></div><div><span class="src">아파트관리신문 · [날짜]</span><h3>아파트 외벽 공사는 AI로 빠르고 정확하게, 에어레카 공식 출범</h3><span class="ext">원문 보기 ↗</span></div></a>
+        <a class="card" href="#"><div class="ph" role="img" aria-label="기사 사진"><span>사진</span></div><div><span class="src">머니투데이 · [날짜]</span><h3>펜테크, AI 건축물 유지관리 플랫폼 '에어레카 3.0' 출범</h3><span class="ext">원문 보기 ↗</span></div></a>
+        <a class="card" href="#"><div class="ph" role="img" aria-label="기사 사진"><span>사진</span></div><div><span class="src">한국아파트신문 · [날짜]</span><h3>펜테크, 킨텍스·코엑스 전시회 동시 참가</h3><span class="ext">원문 보기 ↗</span></div></a>
+        <a class="card" href="#"><div class="ph" role="img" aria-label="기사 사진"><span>사진</span></div><div><span class="src">아파트관리신문 · [날짜]</span><h3>공사 견적 비교부터 에너지 분석까지…공동주택관리산업전서 눈길</h3><span class="ext">원문 보기 ↗</span></div></a>
+        <a class="card" href="#"><div class="ph" role="img" aria-label="기사 사진"><span>사진</span></div><div><span class="src">아파트관리신문 · [날짜]</span><h3>펜테크, 드론·AI 활용한 아파트 외벽 진단 기술 선보여</h3><span class="ext">원문 보기 ↗</span></div></a>
+      </div>
+      <span class="memo block">원본 '소식' 링크 페이지(news.html)는 삭제 — 소식 메뉴는 이벤트 · 언론보도 두 개</span>
+    </div>
+  </section>
+
+  <section class="cta-end" aria-labelledby="end-title" data-bar-hide="end">
+    <div class="wrap">
+      <h2 id="end-title" class="placeholder-copy">[상담으로 이어지는 한 문장]</h2>
+      <div class="btns">
+        <a class="btn" href="quote.html">견적 문의하기</a>
+        <a class="btn line" href="tel:15997041">전화 상담 1599-7041</a>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="wf.js"></script>
+</body>
+</html>
