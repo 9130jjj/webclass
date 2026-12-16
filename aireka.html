@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>에어레카 (AI 외벽진단) | 펜테크</title>
+<meta name="description" content="드론과 AI로 건물 외벽의 균열을 찾아 분석하는 펜테크의 외벽 진단 시스템 에어레카.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="aireka">
+<a class="skip" href="#main">본문 바로가기</a>
+<!-- 이 파일은 tools/build_design_pages.py가 만든 것 — 고칠 때는 그 파일을 고치고 다시 실행 -->
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-bar">
+    <a class="logo" href="index.html"><img src="https://pentech.kr/images/common/logo_color.webp" alt="(주)펜테크 홈" width="154" height="40"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="gnb" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="gnb" id="gnb" aria-label="주 메뉴">
+      <ul class="gnb-list">
+        <li><a class="gnb-top" href="about.html">회사 소개</a>
+          <div class="mega"><div class="wrap mega-in">
+            <div class="mega-head"><p class="mega-title">회사 소개</p><p class="mega-desc">2007년부터 이어 온 펜테크의 길</p></div>
+            <ul class="mega-links"><li><a href="about.html">회사소개<span>개요 · 인사말 · 비전 · ESG</span></a></li><li><a href="history.html">연혁<span>2007 – 2025</span></a></li></ul>
+          </div></div>
+        </li>
+        <li><a class="gnb-top is-cur" href="tech.html">기술공법</a>
+          <div class="mega"><div class="wrap mega-in">
+            <div class="mega-head"><p class="mega-title">기술공법</p><p class="mega-desc">진단부터 부위별 보수까지</p></div>
+            <ul class="mega-links"><li><a href="aireka.html" aria-current="page">에어레카<span>AI 외벽진단</span></a></li><li><a href="roof.html">루프가드<span>지붕방수</span></a></li><li><a href="wall.html">월터가드<span>외벽보수방수</span></a></li><li><a href="parking.html">펜터가드<span>지하주차장 포장</span></a></li><li><a href="road.html">로드가드<span>미끄럼방지 포장</span></a></li><li><a href="polyurea.html">폴리우레아<span>친환경 방수재</span></a></li><li><a href="cert.html">특허 및 인증<span>특허 · 환경표지 · 상표</span></a></li></ul>
+          </div></div>
+        </li>
+        <li><a class="gnb-top" href="cases.html">시공사례</a>
+          <div class="mega"><div class="wrap mega-in">
+            <div class="mega-head"><p class="mega-title">시공사례</p><p class="mega-desc">현장 영상으로 보는 시공 전후</p></div>
+            <ul class="mega-links"><li><a href="cases.html?tab=roof">지붕방수<span>루프가드</span></a></li><li><a href="cases.html?tab=wall">외벽보수·방수<span>월터가드</span></a></li><li><a href="cases.html?tab=floor">바닥재<span>펜터가드 · 로드가드 · 폴리우레아</span></a></li></ul>
+          </div></div>
+        </li>
+        <li><a class="gnb-top" href="quote.html">시공문의</a>
+          <div class="mega"><div class="wrap mega-in">
+            <div class="mega-head"><p class="mega-title">시공문의</p><p class="mega-desc">전화 상담 1599-7041</p></div>
+            <ul class="mega-links"><li><a href="quote.html">견적문의<span>몇 가지만 골라 남기기</span></a></li><li><a href="faq.html">자주묻는질문<span>공법별 질문 35개</span></a></li><li><a href="library.html">자료실<span>카탈로그 · 시방서</span></a></li></ul>
+          </div></div>
+        </li>
+        <li><a class="gnb-top" href="partners.html">협력기업</a>
+          <div class="mega"><div class="wrap mega-in">
+            <div class="mega-head"><p class="mega-title">협력기업</p><p class="mega-desc">펜테크 공법으로 함께 시공할 파트너</p></div>
+            <ul class="mega-links"><li><a href="partners.html#join">협약 모집·문의<span>모집 안내와 문의</span></a></li><li><a href="partners.html#list">협약사 목록<span>지역별 찾기</span></a></li></ul>
+          </div></div>
+        </li>
+        <li><a class="gnb-top" href="event.html">소식</a>
+          <div class="mega"><div class="wrap mega-in">
+            <div class="mega-head"><p class="mega-title">소식</p><p class="mega-desc">이벤트와 언론보도</p></div>
+            <ul class="mega-links"><li><a href="event.html">이벤트<span>에어레카 프로젝트 50</span></a></li><li><a href="press.html">언론보도<span>공식 보도 8건</span></a></li></ul>
+          </div></div>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="sub-hero" aria-label="에어레카 머리">
+    <div class="sub-hero-media"><img src="https://pentech.kr/images/technology/list_02/example_05.webp" alt="" fetchpriority="high" style="object-position:0% 50%"></div>
+    <svg class="sub-roof" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 100 L50 0 L100 100" /></svg>
+    <div class="wrap sub-hero-in">
+      <nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a><span class="sep" aria-hidden="true"></span><a href="tech.html">기술공법</a><span class="sep" aria-hidden="true"></span><span aria-current="page">에어레카</span></nav>
+      <p class="sub-part">AI 외벽진단</p>
+      <h1 class="sub-h1">에어레카<span class="sub-en" lang="en">AIREKA</span></h1>
+      <p class="sub-lead">드론과 AI로 건물 외벽의 균열을 찾아 분석합니다.</p>
+    </div>
+  </section>
+  <nav class="subnav" aria-label="기술공법 하위 메뉴"><div class="wrap"><ul><li><a href="aireka.html" aria-current="page"><span class="nm">에어레카</span><span class="gl">AI 외벽진단</span></a></li><li><a href="roof.html"><span class="nm">루프가드</span><span class="gl">지붕방수</span></a></li><li><a href="wall.html"><span class="nm">월터가드</span><span class="gl">외벽보수방수</span></a></li><li><a href="parking.html"><span class="nm">펜터가드</span><span class="gl">지하주차장 포장</span></a></li><li><a href="road.html"><span class="nm">로드가드</span><span class="gl">미끄럼방지 포장</span></a></li><li><a href="polyurea.html"><span class="nm">폴리우레아</span><span class="gl">친환경 방수재</span></a></li><li><a href="cert.html"><span class="nm">특허 및 인증</span><span class="gl">특허 · 환경표지 · 상표</span></a></li></ul></div></nav>
+  <section class="ss" id="what" aria-labelledby="what-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="kicker">에어레카란</p>
+          <h2 class="h2" id="what-title">눈으로 보기 어려운 균열을<br>데이터로 찾습니다</h2>
+          <p class="lead">펜테크가 넥스비전랩과 함께 만든 외벽 균열 진단 시스템입니다. 드론이 외벽을 촬영하면 AI가 균열과 위험 요소를 찾아 분석합니다.</p>
+          <dl class="info sub-block" style="margin-top:40px">
+            <div><dt>2025년 12월</dt><dd>에어레카 런칭</dd></div>
+            <div><dt>에어레카 3.0</dt><dd>건물 외벽 유지관리 플랫폼으로 출범</dd></div>
+          </dl>
+        </div>
+        <div class="split-photo"><img src="https://pentech.kr/images/about/company/s04_01.webp" alt="드론이 아파트 외벽을 촬영하고 화면에 균열 분석 결과가 표시된 모습" loading="lazy"></div>
+      </div>
+    </div>
+  </section>  <section class="ss tone" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="sh"><p class="kicker">왜 필요한가요</p><h2 class="h2" id="why-title">미세 균열은 누수의 시작점입니다</h2><p class="lead">미세 균열은 눈으로는 잘 보이지 않습니다. 드론과 AI가 사람이 놓치기 쉬운 곳까지 확인합니다.</p></div>
+      <ol class="flow"><li>외벽 균열</li><li>빗물 침투</li><li>단열재 습윤<small>결로 · 곰팡이</small></li><li>철근 부식<small>구조 내구성 저하</small></li></ol>
+    </div>
+  </section>  <section class="ss" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="sh"><p class="kicker">진단 과정</p><h2 class="h2" id="how-title">이렇게 진단합니다</h2></div>
+      <ol class="steps steps-text" style="--cols:5">
+        <li><p class="step-n">1단계</p><p class="step-t">드론으로 외벽 촬영</p></li>
+        <li><p class="step-n">2단계</p><p class="step-t">AI가 균열 위치·길이·심각도 분석</p></li>
+        <li><p class="step-n">3단계</p><p class="step-t">균열 상태를 3D 화면으로 확인</p></li>
+        <li><p class="step-n">4단계</p><p class="step-t">보수 범위를 정해 과잉·누락 방지</p></li>
+        <li><p class="step-n">5단계</p><p class="step-t">시공 전·후 비교 감리 리포트</p></li>
+      </ol>
+    </div>
+  </section>  <section class="ss tone" id="event" aria-labelledby="ev-title">
+    <div class="wrap">
+      <article class="event">
+        <a class="event-media" href="https://youtu.be/XQ4YYhC5gVc" target="_blank" rel="noopener">
+          <span class="event-frame">
+            <img src="https://i.ytimg.com/vi/XQ4YYhC5gVc/maxresdefault.jpg" alt="에어레카 프로젝트 50 안내 영상" loading="lazy" width="1280" height="720">
+            <span class="event-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" /></svg>안내 영상 보기<span class="sr-only">(유튜브 새 창)</span></span>
+          </span>
+        </a>
+        <div class="event-body">
+          <p class="kicker kicker-light">진행 중인 이벤트</p>
+          <h2 id="ev-title"><span class="e-1">에어레카</span><span class="e-2">프로젝트 50</span></h2>
+          <p class="e-3">외벽 균열 무료 진단</p>
+          <dl class="event-facts">
+            <div><dt>대상</dt><dd>2027년 외벽 재도장·균열 보수를 계획 중인 전국 공동주택</dd></div>
+            <div><dt>규모</dt><dd>50개 단지 선정</dd></div>
+            <div><dt>방식</dt><dd>드론으로 촬영하고 AI가 분석해, 균열 위치와 상태를 3D 화면으로 보여 드립니다</dd></div>
+            <div><dt>주최</dt><dd>에어레카 출범 기념 · 펜테크 × 넥스비전랩</dd></div>
+          </dl>
+          <div class="event-btns"><a class="btn btn-white" href="quote.html?type=event">무료 진단 신청하기</a><a class="btn btn-line-white" href="event.html">이벤트 자세히</a></div>
+        </div>
+      </article>
+    </div>
+  </section>  <section class="ss" id="proof" aria-labelledby="proof-title">
+    <div class="wrap">
+      <div class="sh"><p class="kicker">근거</p><h2 class="h2" id="proof-title">특허와 보도</h2></div>
+      <div class="split" style="align-items:start">
+        <div>
+          <ul class="docs" style="--cols:2"><li><figure><div class="doc-img"><img src="https://pentech.kr/upload/certification/1793588970_bwjw1j_0.png" alt="에어레카 관련 등록 건축물 외관 검사 시스템" loading="lazy"></div><figcaption><span class="kind">에어레카 관련 등록</span><h3>건축물 외관 검사 시스템</h3></figcaption></figure></li></ul>
+          <div class="links-row"><a class="text-link" href="cert.html">특허 및 인증 보기</a></div>
+        </div>
+        <div>
+          <h3 class="h3" style="margin-bottom:20px">에어레카 관련 기사</h3>
+          <ul class="press-mini">
+            <li><a href="press.html#p439"><span class="press-src">아파트관리신문</span><b>AI·드론 외벽 진단 기술 무료로 체험한다</b></a></li>
+            <li><a href="press.html#p438"><span class="press-src">머니투데이</span><b>펜테크·넥스비전랩, 건물 외벽 유지관리 플랫폼 '에어레카' 특허 3건 확보</b></a></li>
+            <li><a href="press.html#p437"><span class="press-src">한국아파트신문</span><b>펜테크, AI 외벽 유지관리 플랫폼 에어레카 3.0 출범</b></a></li>
+          </ul>
+          <div class="links-row"><a class="text-link" href="press.html">언론보도 전체 보기</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="end" aria-labelledby="end-title" data-bar-hide="end">
+    <div class="wrap">
+      <h2 class="end-h" id="end-title">외벽 균열, 고치기 전에 먼저 확인하세요.</h2>
+      <div class="door door-main">
+        <a class="door-link" href="quote.html?part=unknown&amp;method=aireka">
+          <span class="door-word">진단 상담 신청</span>
+          <svg class="door-arrow" viewBox="0 0 64 24" aria-hidden="true"><path d="M1 12h60M51 3l10 9-10 9" /></svg>
+        </a>
+      </div>
+      <p class="door-tel">전화로 바로 물어보세요 <a href="tel:15997041">1599-7041</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="ft" id="ft">
+  <div class="wrap ft-grid">
+    <img class="ft-logo" src="https://pentech.kr/images/common/logo_color.webp" alt="(주)펜테크" width="154" height="40" loading="lazy">
+    <dl class="ft-info">
+      <div><dt>본사·기업부설연구소</dt><dd>인천광역시 서해구 보도진로73번길 10</dd></div>
+      <div><dt>제2공장</dt><dd>인천광역시 서해구 백범로810번길 27-1</dd></div>
+      <div><dt>고객문의</dt><dd><a href="tel:15997041">1599-7041</a></dd></div>
+    </dl>
+    <ul class="ft-links">
+      <li><a href="https://blog.naver.com/p5727804" target="_blank" rel="noopener">네이버 블로그<span class="sr-only">(새 창)</span></a></li>
+      <li><a href="https://www.youtube.com/@roofmanTV" target="_blank" rel="noopener">옥상남TV<span class="sr-only">(새 창)</span></a></li>
+      <li><a href="quote.html#privacy">개인정보처리방침</a></li>
+    </ul>
+  </div>
+  <p class="wrap ft-copy">© (주)펜테크</p>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>
